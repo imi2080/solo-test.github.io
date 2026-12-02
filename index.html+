@@ -3,5 +3,6 @@
   <body>
     <h1>우림 시작 페이지</h1>
     <!--위젯 자리 -->
+    <section class="weather-widget">날씨 : 원주 7도</section>
   </body>
   <html>
